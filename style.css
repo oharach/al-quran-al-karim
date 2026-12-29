@@ -15,6 +15,7 @@ a { color: var(--accent); }
 nav a { color: var(--accent); text-decoration: none; border: 2px solid var(--accent); border-radius: 999px; padding: 3px 12px; font-weight: 600; }
 section { background: var(--card); border: 2px solid var(--gold); border-radius: 16px; padding: 4px 20px 12px; margin-bottom: 20px; }
 h2 { font-size: 1.3rem; margin: 16px 0 8px; }
+h3 { font-size: 1.05rem; margin: 16px 0 4px; color: var(--gold); }
 ul { padding-inline-start: 22px; }
 li { margin: 6px 0; }
 kbd { font: 600 0.85em -apple-system, sans-serif; border: 1px solid var(--soft); border-radius: 5px; padding: 0 5px; }
